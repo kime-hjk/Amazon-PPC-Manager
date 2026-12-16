@@ -122,6 +122,10 @@ SP, SB and SD expect different endpoints, media types, request shapes (wrapped o
 
 ## Impact
 
+<!-- TODO: replace with real, approved figures — percentages or time saved, not absolute spend. -->
+- **Campaigns managed:** _N_ SP / SB / SD campaigns from one screen
+- **Manual work removed:** hourly enable and pause now runs automatically (_X hours per week saved_)
+- **Efficiency:** _e.g. ACOS −X% on dayparted campaigns over the N weeks after rollout_
 - **Query latency:** demand heatmap reduced from ~8.8 s to a few milliseconds
 
 ## My role
